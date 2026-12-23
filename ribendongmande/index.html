@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本动漫_日本动漫推荐_日本动漫资讯</title>
+<meta name="description" content="日本动漫官方品牌站，提供日本动漫年度新番推荐、经典作品解析、制作资讯与追番指南，带你深入日本动漫世界。">
+<meta name="keywords" content="日本动漫,日本动漫推荐,新番,动画制作,声优,追番指南">
+<link rel="canonical" href="https://www.nippon-anime.example/">
+<meta property="og:title" content="日本动漫_日本动漫推荐_日本动漫资讯">
+<meta property="og:description" content="日本动漫年度新番、经典作品解析与追番指南，一站式了解日本动漫产业与创作幕后。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日本动漫",
+  "url": "https://www.nippon-anime.example/",
+  "description": "日本动漫品牌站，涵盖新番推荐、作品解析、制作资讯与追番指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.nippon-anime.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "日本动漫",
+  "url": "https://www.nippon-anime.example/",
+  "logo": "https://www.nippon-anime.example/logo.png",
+  "description": "专注日本动漫内容聚合与解读的品牌站点。",
+  "foundingDate": "2021-04-01"
+}
+</script>
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-deep:#1b3f9e;
+  --accent:#e8626b;
+  --accent-soft:#ffe9ec;
+  --ink:#1b2133;
+  --ink-2:#4a5468;
+  --line:#dfe4ee;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ring:#7aa7ff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+:focus-visible{outline:3px solid var(--ring);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0}
+nav a{color:var(--ink-2);font-weight:600;padding:.35rem .2rem;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a:focus{border-bottom-color:var(--brand);color:var(--brand-deep)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:#eef2fb;border:1px solid #d8e0f5;border-radius:999px;padding:.25rem .5rem}
+.search-box input{border:0;background:transparent;font-size:.92rem;padding:.35rem .4rem;width:9.5rem;color:var(--ink)}
+.search-box input:focus{outline:none}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .85rem;cursor:pointer;font-weight:600;transition:.2s;font-size:.85rem}
+.search-box button:hover{background:var(--brand-deep)}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:.7rem;padding:.45rem .8rem;font-weight:700;cursor:pointer;color:var(--brand-deep)}
+.hero{
+  position:relative;
+  background:linear-gradient(120deg,#eaf1ff 0%,#f7f9ff 55%,#ffeef1 100%);
+  overflow:hidden;
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:2.6rem 0}
+.hero-eyebrow{display:inline-block;background:#fff;border:1px solid #cfdcff;color:var(--brand-deep);font-weight:700;font-size:.82rem;padding:.22rem .75rem;border-radius:999px;margin-bottom:.6rem}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.32;margin:.2rem 0 .8rem;letter-spacing:.01em}
+.hero h1 span{color:var(--brand-deep)}
+.hero p{color:var(--ink-2);margin:0 0 1.1rem;font-size:1.02rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;padding:.68rem 1.25rem;border-radius:999px;font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.22s}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#c8d6f7}
+.btn-ghost:hover{background:#f0f5ff;color:var(--brand-deep)}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.3rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-art{
+  border-radius:1.2rem;overflow:hidden;box-shadow:0 18px 40px rgba(27,63,158,.16);
+  border:1px solid #e3eaff;background:#fff;
+}
+section{padding:2.8rem 0}
+section h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.2rem 0 .5rem;letter-spacing:.01em}
+section .lead{color:var(--ink-2);margin:0 0 1.6rem;max-width:60ch}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.tag-row{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s
+}
+.tag-btn:hover{border-color:var(--ring);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:1rem;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(27,63,158,.12);border-color:#c7d6fb}
+.card .thumb{aspect-ratio:16/10;background:#e8eefc;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card .meta{font-size:.78rem;color:var(--ink-2);display:flex;gap:.5rem;flex-wrap:wrap}
+.card .meta .badge{background:var(--accent-soft);color:#b03540;border-radius:999px;padding:.05rem .55rem;font-weight:700}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.card .actions{display:flex;align-items:center;gap:.6rem;margin-top:.35rem}
+.pill{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f1f5ff;border:1px solid #dbe5fb;
+  border-radius:999px;padding:.28rem .75rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);cursor:pointer;transition:.2s
+}
+.pill:hover{background:#e3ecff}
+.pill.done{background:var(--brand);border-color:var(--brand);color:#fff}
+.pill.like.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.pill .num{font-variant-numeric:tabular-nums}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.feat{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1.2rem;transition:.2s}
+.feat:hover{border-color:#c7d6fb;box-shadow:0 12px 26px rgba(27,63,158,.1)}
+.feat h3{margin:.45rem 0 .4rem;font-size:1.05rem}
+.feat p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.feat .ico{width:2.4rem;height:2.4rem;border-radius:.7rem;background:linear-gradient(135deg,#e6eeff,#ffe9ec);display:grid;place-items:center;font-size:1.1rem;font-weight:800;color:var(--brand-deep)}
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1.4rem}
+.panel h3{margin-top:0}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{position:relative;padding:0 0 1.1rem 1.6rem;border-left:2px solid #e3e9f7}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-.46rem;top:.35rem;width:.78rem;height:.78rem;border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px #dbe5fb}
+.timeline strong{display:block;font-size:.95rem}
+.timeline span{font-size:.86rem;color:var(--ink-2)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:.85rem;padding:.85rem 1.05rem;margin-bottom:.7rem}
+.faq details[open]{border-color:#c7d6fb;box-shadow:0 8px 20px rgba(27,63,158,.08)}
+.faq summary{cursor:pointer;font-weight:700;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--brand);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.6rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.notice{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;background:linear-gradient(120deg,#eaf1ff,#ffeef1);border:1px solid #dbe5fb;border-radius:1rem;padding:1.2rem 1.35rem}
+.notice p{margin:0;font-size:.95rem;color:var(--ink-2)}
+.notice strong{color:var(--brand-deep)}
+footer.site{background:#141b2e;color:#c9d3ea;padding:2.2rem 0 1.4rem;margin-top:1rem}
+footer.site a{color:#dbe5fb}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{font-size:1rem;color:#fff;margin:.1rem 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+footer p{font-size:.88rem;color:#a9b6d4;margin:.3rem 0}
+.copyright{border-top:1px solid #263052;margin-top:1.4rem;padding-top:.9rem;font-size:.82rem;color:#8f9dc0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;border:0;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:700;padding:.65rem 1.05rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,111,237,.35);opacity:0;pointer-events:none;transform:translateY(8px);transition:.25s
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);z-index:70;
+  background:#141b2e;color:#fff;padding:.65rem 1.1rem;border-radius:.75rem;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:0 12px 28px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;z-index:80;background:rgba(20,27,46,.55);display:none;align-items:center;justify-content:center;padding:1rem}
+.modal.open{display:flex}
+.modal-card{background:#fff;border-radius:1rem;max-width:32rem;width:100%;padding:1.5rem;border:1px solid var(--line)}
+.modal-card h3{margin:0 0 .6rem}
+.modal-card p{color:var(--ink-2);font-size:.92rem}
+.modal-card input,.modal-card textarea{width:100%;border:1px solid var(--line);border-radius:.6rem;padding:.55rem .7rem;font:inherit;color:var(--ink);margin:.3rem 0 .9rem}
+.modal-card .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.6rem}
+.hidden{display:none !important}
+@media (max-width:1024px){
+  .feat-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding:2rem 0}
+  .hero-art{order:-1}
+  .search-box input{width:7rem}
+}
+@media (max-width:768px){
+  nav{display:none}
+  nav.open{display:block;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(27,63,158,.12)}
+  nav.open ul{flex-direction:column;gap:0;padding:.5rem 1rem 1rem}
+  nav.open a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:inline-block}
+  .nav-bar{position:relative}
+  .search-box input{width:6rem}
+  .feat-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>日本动漫</a>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#recommend">新番推荐</a></li>
+        <li><a href="#classic">经典解析</a></li>
+        <li><a href="#studio">制作幕后</a></li>
+        <li><a href="#market">产业观察</a></li>
+        <li><a href="#guide">追番指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label for="searchInput" class="hidden">搜索日本动漫作品</label>
+        <input id="searchInput" type="search" placeholder="搜索作品或标签" aria-label="搜索日本动漫作品">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-eyebrow">日本动漫 · 年度内容专题</span>
+        <h1 id="heroTitle">日本动漫的世界，从一部作品<span>开始读懂</span></h1>
+        <p>从新番档期到剧场版企划，从原作改编到声优演绎，本站聚焦日本动漫的创作脉络与观赏路径。无论你是刚入门的观众，还是追番多年的资深爱好者，都能在这里找到清晰、有条理的日本动漫参考内容。</p>
+        <p>我们把日本动漫拆解为可理解的部分：作品信息、制作团队、播出安排与观看建议，帮助你在庞杂的片单里快速定位真正值得花时间的内容。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#recommend">查看新番推荐</a>
+          <a class="btn btn-ghost" href="#guide">阅读追番指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4</b><span>年度新番档期</span></div>
+          <div class="stat"><b>12</b><span>重点推荐作品</span></div>
+          <div class="stat"><b>6</b><span>制作与产业栏目</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1200&q=80" alt="日本动漫风格的插画场景，画面中有日式街景与明亮的天空" loading="lazy" width="1200" height="750">
+      </div>
+    </div>
+  </section>
+
+  <section id="recommend" aria-labelledby="recTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="recTitle">日本动漫新番推荐</h2>
+          <p class="lead">按题材筛选，以下是本季值得关注的日本动漫作品。内容涵盖奇幻、日常、科幻、运动等常见方向，点击标签可以快速切换。</p>
+        </div>
+      </div>
+      <div class="tag-row" role="tablist" aria-label="作品题材筛选">
+        <button class="tag-btn active" type="button" data-filter="all">全部</button>
+        <button class="tag-btn" type="button" data-filter="奇幻">奇幻</button>
+        <button class="tag-btn" type="button" data-filter="日常">日常</button>
+        <button class="tag-btn" type="button" data-filter="科幻">科幻</button>
+        <button class="tag-btn" type="button" data-filter="运动">运动</button>
+        <button class="tag-btn" type="button" data-filter="悬疑">悬疑</button>
+      </div>
+      <div class="grid" id="animeGrid">
+        <article class="card" data-tag="奇幻" data-title="星海契约 日本动漫 奇幻">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=800&q=80" alt="日本动漫奇幻题材作品《星海契约》的星空与浮空岛主视觉" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>星海契约</h3>
+            <div class="meta"><span class="badge">奇幻</span><span>1月新番</span><span>24话预定</span></div>
+            <p>以漂浮岛群为舞台的冒险叙事，讲述少年与守约者缔结契约后的成长。世界观设定的完整度与配乐的层次是这一档期的亮点。</p>
+            <div class="actions">
+              <button class="pill like" type="button" aria-pressed="false">♡ <span class="num">128</span></button>
+              <button class="pill save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常" data-title="午后三点的便利店 日本动漫 日常">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=800&q=80" alt="日本动漫日常题材作品《午后三点的便利店》的黄昏街角插画" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>午后三点的便利店</h3>
+            <div class="meta"><span class="badge">日常</span><span>4月新番</span><span>12话预定</span></div>
+            <p>围绕一家社区便利店展开的群像日常，节奏舒缓，台词密度不高但细节扎实。适合在通勤或睡前以单集形式观看。</p>
+            <div class="actions">
+              <button class="pill like" type="button" aria-pressed="false">♡ <span class="num">96</span></button>
+              <button class="pill save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-title="静默轨道 日本动漫 科幻">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="日本动漫科幻题材作品《静默轨道》的轨道空间与地球弧线视觉图" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>静默轨道</h3>
+            <div class="meta"><span class="badge">科幻</span><span>7月新番</span><span>13话预定</span></div>
+            <p>硬科幻方向的日本动漫新作，聚焦近地轨道站的维护班组。工程细节与人物关系的平衡处理得相当克制，值得科幻迷持续关注。</p>
+            <div class="actions">
+              <button class="pill like" type="button" aria-pressed="false">♡ <span class="num">154</span></button>
+              <button class="pill save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="运动" data-title="第二棒 日本动漫 运动">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80" alt="日本动漫运动题材作品《第二棒》的田径场与接力跑道画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>第二棒</h3>
+            <div class="meta"><span class="badge">运动</span><span>10月新番</span><span>25话预定</span></div>
+            <p>以高中接力队为线索的青春运动日本动漫，叙事重心放在交接棒这样的微小瞬间。配角塑造完整，避免了单一主角独大的套路。</p>
+            <div class="actions">
+              <button class="pill like" type="button" aria-pressed="false">♡ <span class="num">112</span></button>
+              <button class="pill save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="雨夜目击者 日本动漫 悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="日本动漫悬疑题材作品《雨夜目击者》的雨夜山间公路画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>雨夜目击者</h3>
+            <div class="meta"><span class="badge">悬疑</span><span>1月新番</span><span>11话预定</span></div>
+            <p>短篇集式的悬疑日本动漫，每两话完成一个案件。脚本结构干净利落，线索回收率高，适合喜欢推理节奏的观众连续观看。</p>
+            <div class="actions">
+              <button class="pill like" type="button" aria-pressed="false">♡ <span class="num">87</span></button>
+              <button class="pill save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="奇幻" data-title="纸灯工坊 日本动漫 奇幻">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=800&q=80" alt="日本动漫奇幻题材作品《纸灯工坊》的夜间灯饰街景插画" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>纸灯工坊</h3>
+            <div class="meta"><span class="badge">奇幻</span><span>4月新番</span><span>12话预定</span></div>
+            <p>以传统工艺为题材的原创日本动漫，讲师徒二人复原失传灯型的经过。美术风格偏手绘质感，画面色调柔和耐看。</p>
+            <div class="actions">
+              <button class="pill like" type="button" aria-pressed="false">♡ <span class="num">73</span></button>
+              <button class="pill save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="hidden" style="margin-top:1rem;color:#b03540;font-weight:600">没有找到匹配的日本动漫作品，请尝试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="classic" aria-labelledby="classicTitle">
+    <div class="wrap">
+      <h2 id="classicTitle">经典日本动漫解析</h2>
+      <p class="lead">经典作品之所以能被反复讨论，往往不是因为剧情复杂，而是在有限的篇幅里完成了对一种情绪的准确表达。下面从三个角度拆解日本动漫的经典性来源。</p>
+      <div class="feat-grid">
+        <article class="feat">
+          <div class="ico" aria-hidden="true">构</div>
+          <h3>结构：单集与长线的平衡</h3>
+          <p>日本动漫常见的季度制结构，让创作者必须在十二话内完成起承转合。经典作品往往在前三话建立观看习惯，在中段制造一次明显的转折，最后两话给出情绪落点。理解这一结构，能大幅提升选片效率。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">声</div>
+          <h3>声演：角色性格的第一层信息</h3>
+          <p>声优对语速、停顿与音量的处理，往往比台词本身更早传达人物性格。日本动漫在配音环节的细致分工，是许多作品辨识度的重要来源。观众在回顾时会发现，记忆最深的往往是某一句台词的语气。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">画</div>
+          <h3>作画：调度与留白的节奏</h3>
+          <p>日本动漫的作画不只是动作流畅度，更包括镜头调度与画面留白。静止镜头里的构图信息、转场处的色块变化，都会影响观感节奏。把作画当作叙事手段来看，能发现大量被忽略的设计。</p>
+        </article>
+      </div>
+      <div class="two-col" style="margin-top:1.6rem">
+        <div class="panel">
+          <h3>日本动漫的四条观看线索</h3>
+          <p>初接触日本动漫时，最容易陷入的问题是片单太多、无从下手。比较稳妥的方式是先锁定一条观看线索，再沿着线索扩展。</p>
+          <ul>
+            <li><strong>原作线索：</strong>从漫画或小说改编作品入手，可以对照原作理解改编取舍，日本动漫的脚本改编质量往往决定了作品的上限。</li>
+            <li><strong>制作线索：</strong>按动画制作公司或监督来梳理，能更快找到风格稳定的作品，也便于理解不同工作室的调度习惯。</li>
+            <li><strong>题材线索：</strong>奇幻、日常、科幻、运动各有成熟的叙事范式，先选定题材再做筛选，能显著减少盲目试看的时间成本。</li>
+            <li><strong>档期线索：</strong>按季度新番追看，可以感受到同一时期创作风潮的集中变化，这也是日本动漫产业观察的一种直观方式。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>近三个季度的趋势观察</h3>
+          <ul class="timeline">
+            <li><strong>原创企划比重上升</strong><span>多部日本动漫选择无原作基础的原创路线，制作委员会在前期投入更多资源用于世界观设定。</span></li>
+            <li><strong>短篇集形式回潮</strong><span>单季内完成多个独立故事的形态重新受到欢迎，适合观众碎片化观看习惯。</span></li>
+            <li><strong>声音与音乐权重提升</strong><span>日本动漫在音响监督与配乐环节的投入增加，作品中声音设计对情绪带动作用更为明显。</span></li>
+            <li><strong>剧场版与电视版联动</strong><span>剧场版承接电视系列热度的做法更加普遍，形成跨媒介的连续传播节奏。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio" aria-labelledby="studioTitle">
+    <div class="wrap">
+      <h2 id="studioTitle">日本动漫制作幕后</h2>
+      <p class="lead">一部日本动漫从企划落地到播出，通常要经过若干部门协作。了解流程，有助于判断作品信息中那些术语的实际含义。</p>
+      <div class="two-col">
+        <div>
+          <p>企划阶段通常由制作委员会发起，先确定播出平台、档期与预算规模，再寻找原作或组建原创脚本团队。这一阶段决定的不仅是作品的体量，还包括后续的宣发节奏。很多日本动漫的视觉方向，在企划书阶段就已经基本成型。</p>
+          <p>进入制作阶段后，脚本会议、分镜、演出、作画、背景美术、上色、摄影合成逐层推进。日本动漫的分工体系非常细，一个正常长度的画面需要经过多轮检查。所谓作画监督，正是负责统一画面水准的关键岗位。</p>
+          <p>声音环节往往在画面完成度较高时启动。录制之前，声优会拿到脚本与角色设定，部分制作方还会安排预备配音，用于确认角色声音的整体平衡。日本动漫的音响监督在这一过程中承担了大量判断工作。</p>
+          <p>最后的摄影合成与剪辑，决定了成片的色调与节奏。许多观众感受到的“画面质感”，其实来自这一环节对光效、色阶与锐度的统一处理。</p>
+        </div>
+        <aside class="panel">
+          <h3>日本动漫制作流程速览</h3>
+          <ul class="timeline">
+            <li><strong>企划与改编权确定</strong><span>确定档期、预算、播出平台</span></li>
+            <li><strong>脚本会议与分镜</strong><span>确立叙事节奏与镜头语言</span></li>
+            <li><strong>演出与作画</strong><span>完成原画、动画与作画修正</span></li>
+            <li><strong>美术与上色</strong><span>统一背景与角色色彩设定</span></li>
+            <li><strong>配音与音效</strong><span>声演录制与音响设计</span></li>
+            <li><strong>摄影合成与播出</strong><span>成片调色、剪辑与送审播出</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="market" aria-labelledby="marketTitle">
+    <div class="wrap">
+      <h2 id="marketTitle">日本动漫产业观察</h2>
+      <p class="lead">日本动漫的产业规模与传播方式正在发生变化。从电视播出到网络平台，从周边衍生到线下活动，作品的寿命被显著拉长。</p>
+      <div class="feat-grid">
+        <article class="feat">
+          <div class="ico" aria-hidden="true">播</div>
+          <h3>播出结构：多平台并行</h3>
+          <p>如今的日本动漫普遍采用电视台与流媒体同步或错时播出的方式。不同平台的更新时间差，会影响观众讨论的集中程度，也影响作品在社交平台上的传播节奏。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">衍</div>
+          <h3>衍生开发：从角色到场景</h3>
+          <p>衍生品开发已不再局限于手办与徽章，主题餐饮、快闪活动、场景还原展览等形式逐渐增多。日本动漫的线下体验成为延长作品热度的关键环节。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">跨</div>
+          <h3>跨国传播：字幕与本地化</h3>
+          <p>海外播出依赖本地化质量，字幕对专有名词与拟声词的处理方式，直接影响海外观众对日本动漫的理解。多语言配音也在部分平台上成为标准配置。</p>
+        </article>
+      </div>
+      <div class="notice" style="margin-top:1.4rem">
+        <p><strong>产业提示：</strong>选择观看渠道时，优先确认作品的正式播出平台，以便获得更稳定的画面质量与字幕版本。日本动漫的企划信息以官方发布为准，二手转述常有档期偏差。</p>
+        <button class="pill" type="button" id="copyLinkBtn">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <h2 id="guideTitle">日本动漫追番指南</h2>
+      <p class="lead">合理的追番节奏能避免疲劳。以下建议按不同观看习惯整理，可结合自身时间安排调整。</p>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" alt="书桌上摊开的记事本与笔，用于记录日本动漫追番计划" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>入门追番：每周三部的节奏</h3>
+            <p>刚开始接触日本动漫，建议每季固定三部，分别覆盖不同题材。既能保证新鲜感，也不会因为单季新番过多而产生倦怠。</p>
+            <div class="actions"><button class="pill like" type="button" aria-pressed="false">♡ <span class="num">45</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80" alt="成排的书籍与笔记本，象征日本动漫补番清单与记录方式" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>补番策略：按完成度筛选</h3>
+            <p>补看往年日本动漫时，优先选择口碑稳定且已完结的作品。避免在未完结的长篇上分散精力，是控制补番时间的常用方法。</p>
+            <div class="actions"><button class="pill like" type="button" aria-pressed="false">♡ <span class="num">61</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80" alt="影院银幕前的座位与灯光，对应日本动漫剧场版观影场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>剧场版观影：先补电视版</h3>
+            <p>多数日本动漫的剧场版与电视系列共享设定，观影前补完关键章节，能避免大量人物关系上的困惑，体验也更完整。</p>
+            <div class="actions"><button class="pill like" type="button" aria-pressed="false">♡ <span class="num">38</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 id="faqTitle">日本动漫常见问题</h2>
+      <p class="lead">以下问题来自观众与读者的常见疑问，点击标题即可展开查看。</p>
+      <div class="faq">
+        <details>
+          <summary>日本动漫的播出时间为什么会因平台而异？</summary>
+          <p>日本动漫通常先在电视台按周播出，流媒体平台会按授权约定在当日或延后上线。不同地区的上线时间差异，取决于平台的本地化与审核安排。</p>
+        </details>
+        <details>
+          <summary>如何判断一部日本动漫的制作水准？</summary>
+          <p>可以优先看制作公司过往作品、监督与系列构成名单。若这些信息与题材契合，通常更容易得到稳定的成片质量。正片的前两话也能反映作画与节奏的整体水准。</p>
+        </details>
+        <details>
+          <summary>日本动漫的季度档期是怎样划分的？</summary>
+          <p>一般按一月至三月、四月至六月、七月至九月、十月至十二月划分为四个季度档期。多数新番按季度为单位制作与播出，长度以十二话或二十四话为常见规格。</p>
+        </details>
+        <details>
+          <summary>观看日本动漫时应该先看原作吗？</summary>
+          <p>并非必须。改编作品通常会在动画中补齐必要信息。先看动画再读原作，更容易注意到改编取舍；先读原作再看动画，则更关注还原与表现方式的差异。</p>
+        </details>
+        <details>
+          <summary>这部日本动漫会不会出续作？</summary>
+          <p>续作决定通常取决于企划收益与制作排期。官方会在播出结束或周年节点公布续作信息，建议关注正式发布渠道，避免依据二手推测做判断。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>日本动漫</h3>
+        <p>专注日本动漫内容聚合与解读，提供新番推荐、经典解析、制作幕后与产业观察。所有内容以公开信息整理，供观众参考。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#recommend">新番推荐</a></li>
+          <li><a href="#classic">经典解析</a></li>
+          <li><a href="#studio">制作幕后</a></li>
+          <li><a href="#guide">追番指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容服务</h3>
+        <ul>
+          <li><a href="#market">产业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button class="pill" type="button" id="submitBtn">投稿入口</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 日本动漫 · 内容整理与品牌展示</span>
+      <span>页面更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到页面顶部">↑ 顶部</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>分享你关注的日本动漫作品或观察，我们会整理后纳入内容栏目。请填写标题与简要说明。</p>
+    <label for="subTitle" style="font-size:.85rem;font-weight:700">标题</label>
+    <input id="subTitle" type="text" placeholder="例如：某部日本动漫的制作亮点">
+    <label for="subContent" style="font-size:.85rem;font-weight:700">简要说明</label>
+    <textarea id="subContent" rows="3" placeholder="写下你想分享的内容要点"></textarea>
+    <div class="row">
+      <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '菜单';
+    }
+  });
+
+  // 标签筛选
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = document.querySelectorAll('#animeGrid .card');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+  function applyFilter(){
+    var kw = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = currentFilter === 'all' || card.dataset.tag === currentFilter;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.classList.toggle('hidden', !show);
+      if(show) shown++;
+    });
+    noResult.classList.toggle('hidden', shown > 0);
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  // 搜索前端过滤
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    applyFilter();
+    var shown = document.querySelectorAll('#animeGrid .card:not(.hidden)').length;
+    toast(shown > 0 ? ('找到 ' + shown + ' 部相关日本动漫作品') : '未找到匹配的日本动漫作品');
+    document.getElementById('recommend').scrollIntoView({behavior:'smooth'});
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞数字变化
+  document.querySelectorAll('.pill.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        numEl.textContent = n - 1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        numEl.textContent = n + 1;
+        toast('已点赞，感谢你的支持');
+      }
+    });
+  });
+
+  // 收藏状态切换
+  document.querySelectorAll('.pill.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('done');
+        btn.textContent = '收藏';
+        toast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('done');
+        btn.textContent = '已收藏';
+        toast('已加入收藏列表');
+      }
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 投稿弹窗
+  var modal = document.getElementById('modal');
+  function openModal(){ modal.classList.add('open'); document.getElementById('subTitle').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){ toast('请先填写投稿标题'); return; }
+    closeModal();
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subContent').value = '';
+    toast('投稿已提交，感谢分享日本动漫内容');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+})();
+</script>
+</body>
+</html>
