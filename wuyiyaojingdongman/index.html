@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五一妖精动漫_妖精动漫最新活动资讯_五一妖精动漫作品观看指南</title>
+<meta name="description" content="五一妖精动漫品牌官网，汇集五一妖精动漫最新内容、作品推荐、活动资讯与观看指南，提供正版妖精动漫系列展示与社区互动体验。">
+<meta name="keywords" content="五一妖精动漫,妖精动漫,动漫作品,动漫资讯,动漫活动">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234f46e5'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='%23fff'>妖</text></svg>">
+<style>
+:root{
+  --brand:#4f46e5;
+  --brand-2:#7c3aed;
+  --brand-light:#eef2ff;
+  --accent:#f43f5e;
+  --accent-light:#ffe4e6;
+  --ink:#1b1633;
+  --ink-2:#4a4468;
+  --line:#e5e3f0;
+  --bg:#f6f5fd;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(45,32,110,.10);
+  --shadow-lg:0 18px 48px rgba(45,32,110,.16);
+  --radius:16px;
+  --radius-sm:10px;
+  --maxw:1180px;
+  --nav-h:64px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ===== 顶部导航 ===== */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  height:var(--nav-h);
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+  color:var(--brand);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(79,70,229,.35);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.5rem .85rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand);}
+.nav a.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);color:var(--ink-2);font-size:1.25rem;
+  align-items:center;justify-content:center;background:#fff;
+}
+.nav-toggle:hover{background:var(--brand-light);color:var(--brand);}
+
+/* ===== 通用 ===== */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;scroll-margin-top:calc(var(--nav-h) + 8px);}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand);background:var(--brand-light);
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{
+  font-size:clamp(1.7rem,4.6vw,2.7rem);
+  line-height:1.32;margin:0 0 1rem;letter-spacing:-.4px;
+}
+h2{
+  font-size:clamp(1.34rem,3vw,1.95rem);
+  line-height:1.4;margin:0 0 .9rem;letter-spacing:-.2px;
+}
+h3{font-size:1.08rem;line-height:1.5;margin:0 0 .5rem;}
+p{margin:0 0 1rem;color:var(--ink-2);}
+.lead{font-size:1.06rem;color:var(--ink-2);max-width:60ch;}
+.sec-head{max-width:720px;margin-bottom:2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  box-shadow:0 8px 20px rgba(79,70,229,.28);
+  transition:transform .2s,box-shadow .2s,filter .2s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(79,70,229,.35);filter:saturate(1.1);}
+.btn-ghost{
+  background:#fff;color:var(--brand);border:1.5px solid #d8d4ee;box-shadow:none;
+}
+.btn-ghost:hover{background:var(--brand-light);box-shadow:0 8px 18px rgba(79,70,229,.14);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;padding-top:clamp(2rem,5vw,3.4rem);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 12% 8%,rgba(124,58,237,.16),transparent 45%),
+             radial-gradient(circle at 88% 85%,rgba(244,63,94,.12),transparent 42%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.hero h1 span{
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.5rem;}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.2rem);
+  padding-top:1.2rem;border-top:1px dashed var(--line);
+}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.3;}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2);}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:var(--shadow-lg);border:5px solid #fff;
+  transform:rotate(.6deg);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s;}
+.hero-figure:hover img{transform:scale(1.045);}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;padding:.5rem .9rem;border-radius:12px;
+  background:rgba(27,22,51,.78);color:#fff;font-size:.8rem;font-weight:600;
+  backdrop-filter:blur(6px);
+}
+
+/* ===== 概览卡片 ===== */
+.overview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.ov-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.ov-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#cfc9f3;}
+.ov-card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  font-size:1.25rem;margin-bottom:.9rem;
+  background:var(--brand-light);color:var(--brand);
+}
+.ov-card:nth-child(2) .ico{background:var(--accent-light);color:var(--accent);}
+.ov-card:nth-child(3) .ico{background:#e0f7f1;color:#0f766e;}
+
+/* ===== 作品区 ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{
+  flex:1 1 260px;min-width:200px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;
+  padding:.5rem .95rem;transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(124,58,237,.14);}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);
+  min-width:0;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;font-size:.87rem;font-weight:600;
+  background:#fff;border:1.5px solid var(--line);color:var(--ink-2);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.work-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.work-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-lg);}
+.work-card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#ece9f9;}
+.work-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .55s;}
+.work-card:hover .thumb img{transform:scale(1.07);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;padding:.24rem .68rem;border-radius:999px;
+  font-size:.74rem;font-weight:700;background:rgba(255,255,255,.94);color:var(--brand);
+  backdrop-filter:blur(4px);
+}
+.work-body{padding:1.1rem 1.15rem 1rem;display:flex;flex-direction:column;flex:1;}
+.work-body p{font-size:.92rem;margin-bottom:.9rem;}
+.work-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.85rem;font-weight:600;
+  color:var(--ink-2);padding:.34rem .62rem;border-radius:9px;transition:background .2s,color .2s;
+}
+.act:hover{background:var(--brand-light);color:var(--brand);}
+.act.liked{color:var(--accent);background:var(--accent-light);}
+.act.saved{color:var(--brand);background:var(--brand-light);}
+.work-meta .spacer{flex:1;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+  background:#fff;border:1.5px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ===== 资讯 ===== */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.news-item:hover{transform:translateX(5px);box-shadow:var(--shadow-lg);}
+.news-item img{width:100%;height:104px;object-fit:cover;border-radius:var(--radius-sm);}
+.news-date{font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.6px;}
+.news-item h3{margin:.25rem 0 .3rem;}
+.news-item p{font-size:.92rem;margin:0;}
+
+/* ===== 互动词条 / FAQ ===== */
+.faq{display:grid;gap:.7rem;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);
+  overflow:hidden;transition:border-color .2s;
+}
+.faq-item.open{border-color:#cdc6f0;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.15rem;display:flex;gap:.8rem;
+  align-items:center;font-weight:700;font-size:1rem;color:var(--ink);
+}
+.faq-q .plus{
+  margin-left:auto;flex:none;width:26px;height:26px;border-radius:50%;
+  display:grid;place-items:center;background:var(--brand-light);color:var(--brand);
+  font-weight:800;transition:transform .3s,background .2s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+}
+.faq-a p{padding:0 1.15rem 1.1rem;margin:0;font-size:.94rem;}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;padding-left:1.7rem;display:grid;gap:1.4rem;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--accent));border-radius:2px;
+}
+.tl-item{position:relative;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.52rem;top:.42rem;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{margin-bottom:.2rem;font-size:1rem;}
+.tl-item p{font-size:.93rem;margin:0;}
+.tl-date{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.4px;}
+
+/* ===== 订阅/社区 ===== */
+.community{
+  background:linear-gradient(135deg,#2b1f63,#4f46e5 55%,#7c3aed);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.community h2{color:#fff;}
+.community p{color:rgba(255,255,255,.86);}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 200px;min-width:0;padding:.78rem 1.1rem;border-radius:999px;border:none;
+  font-size:.94rem;background:rgba(255,255,255,.94);color:var(--ink);outline:none;
+}
+.sub-form input:focus{box-shadow:0 0 0 4px rgba(255,255,255,.35);}
+.sub-form button{
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  background:#fff;color:var(--brand);transition:transform .2s,background .2s;
+  white-space:nowrap;
+}
+.sub-form button:hover{transform:translateY(-2px);background:#f2efff;}
+.sub-msg{font-size:.88rem;margin-top:.7rem;color:#ffe4a8;min-height:1.2em;}
+
+/* ===== 页脚 ===== */
+.footer{background:#1b1633;color:#c8c3e0;padding:3rem 0 1.6rem;}
+.footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.footer a{color:#c8c3e0;font-size:.9rem;display:inline-block;padding:.18rem 0;transition:color .2s,transform .2s;}
+.footer a:hover{color:#fff;transform:translateX(3px);}
+.footer p{color:#9c96bb;font-size:.9rem;}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.84rem;color:#9c96bb;
+}
+
+/* ===== 浮动工具 ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:50;
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  box-shadow:0 10px 24px rgba(79,70,229,.4);font-size:1.1rem;
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:all .28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{filter:brightness(1.1);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);
+  background:#1b1633;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;visibility:hidden;transition:all .3s;z-index:80;pointer-events:none;
+  max-width:80vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{transform:none;order:-1;}
+  .work-grid{grid-template-columns:repeat(2,1fr);}
+  .overview-grid{grid-template-columns:1fr;}
+  .community{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:var(--nav-h);
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);padding:.5rem .9rem .9rem;
+    max-height:0;overflow:hidden;transition:max-height .32s ease,padding .3s;
+    padding-top:0;padding-bottom:0;
+  }
+  .nav.open{max-height:70vh;overflow-y:auto;padding-top:.5rem;padding-bottom:.9rem;}
+  .nav a{padding:.75rem .9rem;border-radius:10px;}
+  .work-grid{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .news-item img{height:150px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="五一妖精动漫 首页">
+      <span class="mark" aria-hidden="true">妖</span>
+      五一妖精动漫
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#overview" class="active">概览</a>
+      <a href="#works">作品</a>
+      <a href="#news">资讯</a>
+      <a href="#faq">问答</a>
+      <a href="#journey">历程</a>
+      <a href="#join">加入</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ 原创妖精幻想厂牌</span>
+        <h1 id="hero-title">五一妖精动漫：把森林、星火与传说<span>做成一整季的梦幻影像</span></h1>
+        <p class="lead">五一妖精动漫是一支专注妖精题材原创内容的创作团队，从角色设定、分镜故事板到成片调色，形成完整的自制链路。我们相信轻薄的羽翼下也能藏住厚重的叙事，因此每一部妖精动漫作品都从一段可被反复细读的世界观开始，再落到具体的角色命运里。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#works">浏览作品合集</a>
+          <a class="btn btn-ghost" href="#join">加入创作社区</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>26部</strong><span>自制妖精动漫短片</span></div>
+          <div><strong>18位</strong><span>常驻签约画师</span></div>
+          <div><strong>420万</strong><span>累计播放与追更</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="五一妖精动漫原创短片中的森林场景与妖精角色主视觉" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">五一妖精动漫 · 年度主视觉</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section id="overview" aria-labelledby="ov-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌概览</span>
+        <h2 id="ov-title">为什么妖精题材，值得五一妖精动漫投入一件件做下去</h2>
+        <p class="lead">妖精动漫的魅力不在大场面，而在于「轻」与「细」——一片鳞光、一次扇翅、一段没说出口的告别。我们把它拆成三条稳定推进的生产线，让创作保持手感，也让观众总能找到新鲜的入口。</p>
+      </div>
+      <div class="overview-grid">
+        <article class="ov-card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>原创动画短片线</h3>
+          <p>每季度固定推出两到三部妖精动漫短片，单片时长控制在六到十二分钟。团队坚持手绘关键帧与数字合成混合，保留线条的呼吸感，让妖精角色的动作在屏幕上更接近真实飞舞的节奏，而不是机械的循环。</p>
+        </article>
+        <article class="ov-card">
+          <div class="ico" aria-hidden="true">📖</div>
+          <h3>设定集与世界观线</h3>
+          <p>围绕妖精动漫的土壤、节气、契约与禁忌，我们持续出版图文设定内容。每一只妖精都有明确的族群来源、羽翼材质与能力代价，这让故事的冲突有据可依，也让读者在二创时有充足的细节可以生长。</p>
+        </article>
+        <article class="ov-card">
+          <div class="ico" aria-hidden="true">🌿</div>
+          <h3>线下放映与共创线</h3>
+          <p>五一妖精动漫会不定期在独立书店与艺术空间举办小型放映会，把成片、原画与分镜一并展示，并邀请观众现场参与配音与角色设计投票，让妖精动漫从"被观看"变成"被共同参与"。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">作品合集</span>
+        <h2 id="works-title">五一妖精动漫作品库：按题材筛选你感兴趣的那一部</h2>
+        <p class="lead">下面这些妖精动漫作品覆盖森林童话、星象奇谈、都市奇遇与古典志怪四类方向。你可以用关键词搜索标题或简介，也可以点标签快速切换；喜欢与收藏都会即时记录下来。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="workSearch" class="sr-only">搜索妖精动漫作品</label>
+          <input id="workSearch" type="search" placeholder="搜索作品名称或简介关键词…">
+        </div>
+        <div class="chips" role="group" aria-label="按题材筛选作品">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="森林">森林童话</button>
+          <button class="chip" data-tag="星象">星象奇谈</button>
+          <button class="chip" data-tag="都市">都市奇遇</button>
+          <button class="chip" data-tag="志怪">古典志怪</button>
+        </div>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <article class="work-card" data-tag="森林" data-keywords="萤火 湿地 妖精 夏夜 治愈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=700&q=70" alt="妖精动漫短片《萤火渡》中的夏夜湿地与萤光场景" loading="lazy" width="700" height="438">
+            <span class="tag">森林童话</span>
+          </div>
+          <div class="work-body">
+            <h3>《萤火渡》</h3>
+            <p>一支负责在夏季点亮湿地的妖精小队，在人类修起堤坝后被迫寻找新的栖息地。短片用流动的水彩质感铺陈夜色，把告别处理得非常克制。</p>
+            <div class="work-meta">
+              <button class="act like" data-count="128" aria-pressed="false">♥ <span>128</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span class="news-date">第9分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="星象" data-keywords="星座 图书馆 观测 少女 夜空">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1444927714506-8492d94b5ba0?auto=format&fit=crop&w=700&q=70" alt="妖精动漫短片《七曜守夜人》中的星象观测塔与夜空" loading="lazy" width="700" height="438">
+            <span class="tag">星象奇谈</span>
+          </div>
+          <div class="work-body">
+            <h3>《七曜守夜人》</h3>
+            <p>天文台里住着一群以星象为食的妖精，它们必须在每个节气校准星座的缝隙。这次一颗迷路的流星，把两位守夜人的值守排班彻底打乱。</p>
+            <div class="work-meta">
+              <button class="act like" data-count="204" aria-pressed="false">♥ <span>204</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span class="news-date">第12分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="都市" data-keywords="地铁 便利店 羽毛 通勤 日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="妖精动漫短片《羽毛便利店》中城市街道与飘落羽毛的画面" loading="lazy" width="700" height="438">
+            <span class="tag">都市奇遇</span>
+          </div>
+          <div class="work-body">
+            <h3>《羽毛便利店》</h3>
+            <p>白天它是一家再普通不过的便利店，入夜后才卖妖精需要的东西：一小瓶露水、一截月光、一枚不会说谎的硬币。故事从一位回头客开始。</p>
+            <div class="work-meta">
+              <button class="act like" data-count="96" aria-pressed="false">♥ <span>96</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span class="news-date">第7分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="志怪" data-keywords="古画 山精 墨色 传说 东方">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="妖精动漫短片《山鬼赴约》中雾气山谷与东方传说意象" loading="lazy" width="700" height="438">
+            <span class="tag">古典志怪</span>
+          </div>
+          <div class="work-body">
+            <h3>《山鬼赴约》</h3>
+            <p>改编自民间山精传说，讲述一只被画在纸上的妖精，每年只能实体化一次，去赴一场早就无人记得的旧约。墨色与留白构成整部妖精动漫的基调。</p>
+            <div class="work-meta">
+              <button class="act like" data-count="312" aria-pressed="false">♥ <span>312</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span class="news-date">第11分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="森林" data-keywords="苔藓 雨林 音乐 昆虫 律动">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="妖精动漫短片《苔藓乐队》中雨后森林与苔藓特写" loading="lazy" width="700" height="438">
+            <span class="tag">森林童话</span>
+          </div>
+          <div class="work-body">
+            <h3>《苔藓乐队》</h3>
+            <p>雨后苔藓会长出一群会发声的小妖精，它们组成临时乐队，让整片林子的昆虫跟着律动。一部几乎没有台词、全靠节奏推进的妖精动漫。</p>
+            <div class="work-meta">
+              <button class="act like" data-count="158" aria-pressed="false">♥ <span>158</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span class="news-date">第6分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="星象" data-keywords="极光 冰原 迁徙 罗盘 旅程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=700&q=70" alt="妖精动漫短片《极光罗盘》中冰原与极光色彩的旅程画面" loading="lazy" width="700" height="438">
+            <span class="tag">星象奇谈</span>
+          </div>
+          <div class="work-body">
+            <h3>《极光罗盘》</h3>
+            <p>当极光开始偏移，迁徙的妖精不得不依靠一枚会流泪的罗盘重新规划路线。制作者用冷暖交织的色温，把旅途中的孤独与期待同时呈现出来。</p>
+            <div class="work-meta">
+              <button class="act like" data-count="77" aria-pressed="false">♥ <span>77</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span class="news-date">第10分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip" hidden>没有匹配到作品，换个关键词试试，例如「萤火」「极光」或「古画」。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">团队动态</span>
+        <h2 id="news-title">五一妖精动漫近期资讯与制作进度</h2>
+        <p class="lead">从剧本会到调色间，我们把妖精动漫制作的每一个阶段都公开一部分，让关注这个题材的人能看到作品是如何一步步长出来的。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=400&q=70" alt="五一妖精动漫工作室内画师正在绘制分镜故事板" loading="lazy" width="400" height="260">
+          <div>
+            <span class="news-date">2026年11月28日</span>
+            <h3>冬季新作《雪线妖精》进入正式分镜阶段</h3>
+            <p>编剧组完成了全片三十七个场景的台词定稿，美术组同步交付了雪线环境的色彩脚本。这部妖精动漫将首次尝试用固定长镜头表现雪崩前几秒的静默。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=400&q=70" alt="五一妖精动漫现场放映会与观众交流的环节" loading="lazy" width="400" height="260">
+          <div>
+            <span class="news-date">2026年11月16日</span>
+            <h3>《萤火渡》加映场圆满结束，观众投票最想复刻的妖精是"拾光"</h3>
+            <p>本场放映共开放八十个席位，结束后我们收集到一百二十份反馈表。有超过六成观众希望看到拾光一族的番外，这会成为下一季妖精动漫备选项目的依据。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=70" alt="五一妖精动漫设定集书籍与手绘设定稿平铺" loading="lazy" width="400" height="260">
+          <div>
+            <span class="news-date">2026年10月30日</span>
+            <h3>妖精动漫设定集第二卷开放预购，新增羽翼材质章节</h3>
+            <p>第二卷收录了四十六只妖精的完整设定，其中"羽翼材质"章节详细说明了不同种族翅膀在光照下的表现差异，也给出了画师自用配色参考表。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=400&q=70" alt="五一妖精动漫调色间屏幕显示星象场景调色对比" loading="lazy" width="400" height="260">
+          <div>
+            <span class="news-date">2026年10月12日</span>
+            <h3>《七曜守夜人》完成终混，声场采用双耳录音</h3>
+            <p>为了让星象场景更有包围感，声音团队在空旷录音棚里完成了星轨滑行的即兴演奏，并在后期做成了适合普通耳机聆听的双耳版本，敬请期待。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于五一妖精动漫，你可能想知道的几件事</h2>
+        <p class="lead">点击问题展开答案。如果你还有未解答的疑问，可以在下方社区入口留言，我们的编辑会在一周内回复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五一妖精动漫的作品在哪里可以完整观看？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们的妖精动漫短片会先在品牌官网公布预告与片段，随后在各主流视频平台上线完整版。部分古早作品仅保留在设定集随附的影像资料中，需要购买设定集才可看到。每部作品上线时，我们都会在资讯区同步一条带链接的公告。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">妖精动漫的"妖精"设定有没有统一的规则？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>有。每一位妖精都必须回答三个问题：它依附什么自然现象而生、它施放能力需要付出什么代价、它在什么条件下会消散。这三条构成了五一妖精动漫所有故事的底层约束，也是我们拒绝无成本超能力设定的原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通创作者可以向你们投稿吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们常年开放妖精动漫的短片脚本与角色设计投稿，偏好有明确世界观支撑、篇幅在十页以内的方案。投稿后两到三周会收到初筛反馈，通过初筛的项目会安排一次线上沟通，确认是否进入样片制作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">设定集与周边会不会补货？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>设定集采用小批量印刷，售罄后通常需要两到三个月重新排期。周边则视工艺难度决定是否再版：纸质类基本会补货，金属与树脂类一般只做一版。关注资讯区公告是最快的补货提醒方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么妖精动漫里的节奏普遍偏慢？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这是刻意的选择。妖精的体型与行动方式决定了它们的视角处于缓慢移动的世界里，如果镜头剪得太快，观众就来不及看清一片翅膀如何被露水打湿。我们宁愿把一部短片拍得安静，也不想让情绪被节奏推着走。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 历程 -->
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌历程</span>
+        <h2 id="journey-title">从一间小工作室，到妖精动漫的持续出版</h2>
+        <p class="lead">妖精动漫最初的形态，只是几位画师在周末互相交换的几张设定草稿。几年下来，它变成了有排期、有评审、有观众的作品线，但出发点从未改变。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-date">2019 年 · 起点</span>
+          <h3>几张草稿聚成了第一个妖精族群</h3>
+          <p>三位成员在一次线下同人展上相遇，随后在合租的客厅里画出了最早的一批妖精形象，当时还没有任何成片，只有一本手写编号的设定笔记。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2021 年 · 首部成片</span>
+          <h3>《萤火渡》试映，确定妖精动漫的方向</h3>
+          <p>第一部九分钟的短片完成后，团队确认了两条原则：不用复杂三维模型替代手绘毛发，不用密集剪辑遮盖情绪。这两条后来成为五一妖精动漫的长期标准。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2023 年 · 设定体系化</span>
+          <h3>建立三问设定法与族群分类</h3>
+          <p>随着角色数量增加，团队整理出一套可校验的设定规则，让不同导演拍出的妖精动漫仍能在同一个世界里自洽。设定集第一卷也在这一年完成印制。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026 年 · 开放共创</span>
+          <h3>放映、投稿与线上社区同步开启</h3>
+          <p>如今五一妖精动漫拥有稳定的季度排期，并把一部分创作权重交给观众与投稿者。我们希望这个厂牌不是单向输出，而是一群人共同喂养一棵还在长的树。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="community">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">共创入口</span>
+          <h2 id="join-title">订阅五一妖精动漫通讯，第一时间收到新作与放映通知</h2>
+          <p>每月一封，内容包含下季度妖精动漫排期、设定集进展、线下放映报名方式与一则创作随笔。我们不发促销邮件，也不会把邮箱交给第三方。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="subEmail" class="sr-only">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="sub-msg" id="subMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>五一妖精动漫</h4>
+        <p>专注妖精题材原创影像的品牌厂牌，以手绘关键帧与克制叙事，持续制作短片、设定集与线下放映内容。</p>
+      </div>
+      <div>
+        <h4>作品与内容</h4>
+        <a href="#works">妖精动漫作品库</a><br>
+        <a href="#works">森林童话系列</a><br>
+        <a href="#works">星象奇谈系列</a><br>
+        <a href="#works">古典志怪系列</a>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <a href="#overview">品牌概览</a><br>
+        <a href="#journey">发展历程</a><br>
+        <a href="#news">团队资讯</a><br>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h4>参与共创</h4>
+        <a href="#join">订阅通讯</a><br>
+        <a href="#faq">投稿说明</a><br>
+        <a href="#works">角色投票</a><br>
+        <a href="#join">线下放映报名</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 五一妖精动漫 保留所有权利</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastTimer=null;
+  var toastEl=document.getElementById('toast');
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=['overview','works','news','faq','journey','join'].map(function(id){return document.getElementById(id);});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('active', l.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 2. 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('workSearch');
+  var workGrid=document.getElementById('workGrid');
+  var cards=Array.prototype.slice.call(workGrid.querySelectorAll('.work-card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tagOk=(currentTag==='all')||(card.dataset.tag===currentTag);
+      var text=(card.querySelector('h3').textContent+' '+(card.querySelector('p').textContent)+' '+(card.dataset.keywords||'')).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden=visible!==0;
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentTag=chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 3. 点赞与收藏 */
+  workGrid.addEventListener('click',function(e){
+    var btn=e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.count,10);
+      var on=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      span.textContent=on?base+1:base;
+      showToast(on?'已为这部妖精动漫点赞':'已取消点赞');
+    }else if(btn.classList.contains('save')){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入你的妖精动漫收藏夹':'已从收藏夹移除');
+    }
+  });
+
+  /* 4. FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var panel=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      panel.style.maxHeight=open?panel.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 5. 订阅表单反馈 */
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  var subEmail=document.getElementById('subEmail');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(subEmail.value||'').trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      subMsg.textContent='请填写有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color='#ffd0d7';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent='订阅成功，下一封妖精动漫通讯将发送至 '+v;
+    subMsg.style.color='#ffe4a8';
+    showToast('感谢订阅五一妖精动漫通讯');
+    subForm.reset();
+  });
+
+  /* 6. 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"五一妖精动漫",
+      "description":"五一妖精动漫是专注妖精题材原创动画短片、设定集与线下放映的创作厂牌。",
+      "slogan":"把森林、星火与传说做成一整季的梦幻影像"
+    },
+    {
+      "@type":"WebSite",
+      "name":"五一妖精动漫",
+      "url":"https://www.wuyi-yaojing-dm.example/",
+      "inLanguage":"zh-CN",
+      "description":"五一妖精动漫官网，提供妖精动漫作品合集、团队资讯、常见问答与共创订阅入口。"
+    },
+    {
+      "@type":"CreativeWork",
+      "name":"萤火渡",
+      "creator":{"@type":"Brand","name":"五一妖精动漫"},
+      "genre":"妖精动漫短片",
+      "inLanguage":"zh-CN",
+      "description":"五一妖精动漫出品的森林童话短片，讲述湿地妖精在堤坝建成后寻找新栖息地的故事。"
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
